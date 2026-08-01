@@ -27,28 +27,8 @@ trendora/
     └── admin/                  # Admin paneli (CRUD, stok, endirim, sifariş statusu)
 ```
 
-## İşə salınma
 
-```bash
-cd backend
-npm install
-npm run seed      # nümunə admin/müştəri/məhsul/promokod məlumatlarını yaradır
-npm start          # http://localhost:4000 ünvanında server başlayır
-```
 
-Brauzerdə:
-- **Müştəri paneli:** http://localhost:4000/
-- **Admin paneli:** http://localhost:4000/admin/
-
-### Demo hesablar (seed skriptindən sonra)
-| Rol | Email | Şifrə |
-|---|---|---|
-| Super Admin | admin@trendora.az | admin123 |
-| Admin | elvin.admin@trendora.az | admin123 |
-| Operator | nermin.operator@trendora.az | admin123 |
-| Müştəri | aysel@example.com | musteri123 |
-
-Demo promokod: **TRENDORA10** (10% endirim)
 
 ## Əsas funksionallıq
 
