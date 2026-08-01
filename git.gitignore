@@ -1,0 +1,17 @@
+# Node.js asılılıqları
+node_modules/
+
+# Mühit dəyişənləri və məxfi məlumatlar
+.env
+
+# Əməliyyat sistemi və IDE faylları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build və loq faylları
+dist/
+build/
+*.log
+npm-debug.log*
